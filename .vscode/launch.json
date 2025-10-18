@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Debug llmService",
+      "type": "python",
+      "request": "launch",
+      "module": "app.llmService",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}/src"
+    },
+    {
+      "name": "Debug messageService",
+      "type": "python",
+      "request": "launch",
+      "module": "app.service.messageService",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}/src"
+    },
+    {
+        "name": "Debug messageUtil",
+      "type": "python",
+      "request": "launch",
+      "module": "app.messageUtil",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}/src"
+    },
+    {
+  "name": "Debug App",
+  "type": "python",
+  "request": "launch",
+  "module": "app",
+  "cwd": "${workspaceFolder}/src",
+  "console": "integratedTerminal",
+  "justMyCode": true
+}
+  ]
+}
